@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset or verification code, please cite it as below."
+title: "Hidden Pre-X-ray Optical/UV Nuclear Eruptions (404-1,106 d) in Three 'Optically Dark' eROSITA X-ray TDEs Across Both Hemispheres (Gaia DR4 + 3.6m CFHT MegaPrime + 4m Blanco/DECam)"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "@noemascope"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Belzedar94/allsky-3-erosita-dark-tdes-gaia-dr4"
+keywords:
+  - "Tidal Disruption Event"
+  - "TDE"
+  - "eROSITA"
+  - "Gaia DR4"
+  - "CFHT MegaPrime"
+  - "DECam"
+  - "SRGE J161001.2+330121"
+  - "1eRASS J064449.4-603704"
+  - "eRASSU J145622.8-283853"
